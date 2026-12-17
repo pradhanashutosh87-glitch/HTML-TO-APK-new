@@ -32,6 +32,8 @@ jobs:
       - name: Publish APK to apk-output branch
         run: |
           git config user.name "github-actions[bot]"
+          git config --global user.email "you@example.com"
+          git config --global user.name "GitHub Actions"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           rm -rf /tmp/apk_out
           mkdir -p /tmp/apk_out
